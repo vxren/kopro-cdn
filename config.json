@@ -1,0 +1,19 @@
+﻿{
+  "version": "1.0",
+  "motd": "",
+  "maintenanceMode": false,
+  "features": {
+    "rolify": true,
+    "kobuxConverter": true,
+    "bannedProfiles": true,
+    "collapseSidebar": true,
+    "friendActivity": true,
+    "limitedPriceAlerts": true,
+    "enhancedSearch": true,
+    "profileValue": true,
+    "quickBuyHistory": true,
+    "groupRankManager": true,
+    "avatarOutfitSaver": true,
+    "sessionStats": true
+  }
+}
